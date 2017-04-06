@@ -16,12 +16,6 @@
 ## datetime
 
 ```
-down vote
-accepted
-	
-
-Something like the following example. Note I'm in Eastern Australia (UTC + 10 hours at the moment).
-
 >>> import datetime
 >>> dtnow = datetime.datetime.now();dtutcnow = datetime.datetime.utcnow()
 >>> dtnow
