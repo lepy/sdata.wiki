@@ -1,3 +1,7 @@
+# sdata wiki
+
+## example data structure
+
 ```
         testprogram_a
         ├── metadata.yaml
@@ -13,3 +17,5 @@
             │   └── report.pdf
             └── metadata.yaml
 ```
+
+## [[units]]
