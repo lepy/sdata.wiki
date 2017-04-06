@@ -45,4 +45,4 @@
 |	VD	   	|Velocity, Diff. from Displ. 				|m/s 				|
 |	VE	   	|Velocity 									|m/s 				|
 |	VO	   	|Voltage 									|V 					|
-|	VU	   	|Volume 									|m*m*m 				|
+|	VU	   	|Volume 									|m  * m * m 				|
