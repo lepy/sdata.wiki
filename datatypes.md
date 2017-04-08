@@ -3,9 +3,9 @@
 * Group
 * Dataset
 * Testprogram(Group)
-* Table(Data)
+* Table(Dataset)
 * Testseries(Group)
-* Test(Group?)
+* Test(Group)
 
 ## python vs. blaze.datashape
 |Python type	|Datashape|
