@@ -1,7 +1,7 @@
 # data types
 
 * Group
-* Data
+* Dataset
 * Testprogram(Group)
 * Table(Data)
 * Testseries(Group)
