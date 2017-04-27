@@ -2,14 +2,15 @@
 
 * name
 * value
+* dtype
 * unit
 * description
-* dtype
 
 ## dtype
 
-* int
-* float
-* str
-* timestamp (datetime.isoformat with timezone)
+* int, (int32, int64)
+* float, (float32, float64, float128)
+* str, (unicode)
+* timestamp (= datetime.isoformat with timezone)
+
 
