@@ -1,12 +1,13 @@
 # metadata
 
+## Attribute in metadata
 * name
 * value
 * dtype
 * unit
 * description
 
-## dtype
+## dtypes of attributes 
 
 * int, (int32, int64)
 * float, (float32, float64, float128)
