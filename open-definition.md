@@ -11,3 +11,5 @@ It can be summed up in the statement that:
 Put most succinctly:
 
 > “Open data and content can be freely used, modified, and shared by anyone for any purpose”
+
+[opendefinition.org](http://opendefinition.org/)
