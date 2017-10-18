@@ -27,3 +27,5 @@
 * [[metadata]]
 * [[datatypes]]
 * [[units]]
+
+* [open data](https://opendatacommons.org/licenses/by/summary/)
