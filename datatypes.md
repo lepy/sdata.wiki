@@ -47,4 +47,9 @@ table metadata
 }
 ```
 
-https://datahub.io/docs/data-packages/tabular
+Links:
+
+* https://datahub.io/docs/data-packages/tabular
+* https://github.com/frictionlessdata/tableschema-py
+* https://specs.frictionlessdata.io/tabular-data-resource/
+* https://specs.frictionlessdata.io/data-package/
