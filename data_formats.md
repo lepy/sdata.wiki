@@ -13,11 +13,11 @@ The Digital Object Identifier (DOI) System is for identifying content objects in
 
 The METS schema is a standard for encoding descriptive, administrative, and structural metadata regarding objects within a digital library.
 
-### Open Archives Initiative Protocol for Metadata Harvesting (OAI-PMH)
+### [Open Archives Initiative Protocol for Metadata Harvesting (OAI-PMH)](http://www.openarchives.org/pmh/)
 
 OAI-PMH provides a standard way for a data repository to expose metadata to third party indexing engines.
 
-### Open Data Protocol (OData)
+### [Open Data Protocol (OData)](http://www.odata.org/)
 
 The OData Protocol is an application-level protocol for interacting with data via RESTful web services.
 
