@@ -36,3 +36,10 @@ XFDU defines the CCSDS Recommended Standard for the packaging of data and metada
 ### [XMP](http://www.adobe.com/products/xmp.html)
 
 Adobe's Extensible Metadata Platform (XMP) is a labeling technology that metadata about a file to be embedded into the file itself.
+
+### [Metadata Working Group](http://www.metadataworkinggroup.org/specs/)
+
+The Metadata Working Group (MWG) is a consortium of leading companies in the digital media industry, focused on the following goals:
+
+* Preservation and seamless interoperability of digital image metadata
+* Interoperability and availability to all applications, devices, and services
