@@ -9,7 +9,7 @@
 ### [DOI](http://www.doi.org/)
 The Digital Object Identifier (DOI) System is for identifying content objects in the digital environment.
 
-### Metadata Encoding and Transmission Standard (METS)
+### [Metadata Encoding and Transmission Standard (METS)](http://www.loc.gov/standards/mets/)
 
 The METS schema is a standard for encoding descriptive, administrative, and structural metadata regarding objects within a digital library.
 
