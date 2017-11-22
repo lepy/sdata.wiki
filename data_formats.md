@@ -6,7 +6,7 @@
 
 ## Standards
 
-### DOI
+### [DOI](http://www.doi.org/)
 The Digital Object Identifier (DOI) System is for identifying content objects in the digital environment.
 
 ### Metadata Encoding and Transmission Standard (METS)
