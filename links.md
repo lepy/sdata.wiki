@@ -21,3 +21,4 @@
 * What is Metadata Management? https://www.youtube.com/watch?v=Ioxr2mcOLjE
 * https://de.wikipedia.org/wiki/XML_Metadata_Interchange
 * http://www.omg.org/spec/XMI/About-XMI/
+* http://www.dcc.ac.uk/resources/subject-areas/physical-science
