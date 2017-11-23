@@ -39,3 +39,7 @@ iRODS software was designed to allow curators utilising heterogeneous storage an
 ### share
 
 * http://databin.pudo.org/
+
+### states
+
+* Python Finite State Machines made easy. https://github.com/fgmacedo/python-statemachine
