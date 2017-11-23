@@ -38,6 +38,7 @@
 * https://kepler-project.org/users/features
 * http://www.taverna.org.uk/
 * https://www.myexperiment.org/home
+* https://github.com/druths/xp
 
 ### [iRODS](https://irods.org/)
 
