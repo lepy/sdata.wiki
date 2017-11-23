@@ -30,6 +30,7 @@
 * Coda is a file system organizer, designed for data scientists https://github.com/bprinty/coda
 * http://dictionary.casrai.org/Category:Research_Data_Domain
 * http://dictionary.casrai.org/Category:Research_Admin_Domain
+* DIF https://gcmd.nasa.gov/add/difguide/index.html
 
 ## workflow
 
