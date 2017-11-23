@@ -25,6 +25,7 @@
 * https://github.com/abstractfactory/openmetadata
 * dataset: databases for lazy people http://dataset.readthedocs.io/en/latest/
 * open metadata Markup Language http://www.g-node.org/projects/odml
+* Coda is a file system organizer, designed for data scientists https://github.com/bprinty/coda
 
 ## workflow
 
