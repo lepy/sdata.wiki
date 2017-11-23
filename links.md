@@ -31,6 +31,7 @@
 * http://dictionary.casrai.org/Category:Research_Data_Domain
 * http://dictionary.casrai.org/Category:Research_Admin_Domain
 * DIF https://gcmd.nasa.gov/add/difguide/index.html
+* metadata companion library for paegan data model https://github.com/ioos/wicken
 
 ## workflow
 
