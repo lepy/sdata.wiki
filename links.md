@@ -23,6 +23,7 @@
 * http://www.omg.org/spec/XMI/About-XMI/
 * http://www.dcc.ac.uk/resources/subject-areas/physical-science
 * https://github.com/abstractfactory/openmetadata
+* dataset: databases for lazy people http://dataset.readthedocs.io/en/latest/
 
 ## workflow
 
