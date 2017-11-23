@@ -28,6 +28,8 @@
 * dataset: databases for lazy people http://dataset.readthedocs.io/en/latest/
 * open metadata Markup Language http://www.g-node.org/projects/odml
 * Coda is a file system organizer, designed for data scientists https://github.com/bprinty/coda
+* http://dictionary.casrai.org/Category:Research_Data_Domain
+* http://dictionary.casrai.org/Category:Research_Admin_Domain
 
 ## workflow
 
