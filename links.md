@@ -16,7 +16,7 @@
 
 * Top 10 Mistakes in Data Management https://www.youtube.com/watch?v=5Pl671FH6MQ
 * https://figshare.com/articles/Research_data_management_an_introduction_Training_materials_RDM_Support_basic_training_course_for_information_specialists_session_1/1285066
-
+* A research data management plugin for the Git version control system. https://github.com/ctjacobs/git-rdm
 ## Meta Data Management 
 
 * What is Metadata Management? https://www.youtube.com/watch?v=Ioxr2mcOLjE
