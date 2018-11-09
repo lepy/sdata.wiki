@@ -46,3 +46,5 @@
 |	VE	   	|Velocity 									|m/s 				|
 |	VO	   	|Voltage 									|V 					|
 |	VU	   	|Volume 									|m  * m * m 				|
+
+* https://en.wikipedia.org/wiki/Joint_Committee_for_Guides_in_Metrology#VIM:_International_vocabulary_of_metrology
