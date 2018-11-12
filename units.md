@@ -49,3 +49,4 @@
 
 * https://en.wikipedia.org/wiki/Joint_Committee_for_Guides_in_Metrology#VIM:_International_vocabulary_of_metrology
 * https://github.com/yt-project/unyt
+* https://github.com/python-quantities/python-quantities
