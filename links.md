@@ -51,3 +51,10 @@ iRODS software was designed to allow curators utilising heterogeneous storage an
 ### states
 
 * Python Finite State Machines made easy. https://github.com/fgmacedo/python-statemachine
+
+### key/value stores
+
+* https://github.com/coleifer/unqlite-python
+* https://pypi.org/project/sqlitedict/
+* https://github.com/wiredtiger/wiredtiger/blob/master/examples/python/ex_access.py
+* https://github.com/jamesls/semidbm
