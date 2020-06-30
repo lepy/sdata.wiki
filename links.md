@@ -62,4 +62,5 @@ iRODS software was designed to allow curators utilising heterogeneous storage an
 * https://github.com/dagnelies/pysos
 * https://pythonhosted.org/ajgu/
 * https://tinydb.readthedocs.io/en/latest/index.html
-* JMESPath (pronounced "james path") allows you to declaratively specify how to extract elements from a JSON document. https://github.com/jmespath/jmespath.py
+  * JMESPath (pronounced "james path") allows you to declaratively specify how to extract elements from a JSON document. https://github.com/jmespath/jmespath.py
+  * https://github.com/ICRAR/ijson
