@@ -58,3 +58,5 @@ iRODS software was designed to allow curators utilising heterogeneous storage an
 * https://pypi.org/project/sqlitedict/
 * https://github.com/wiredtiger/wiredtiger/blob/master/examples/python/ex_access.py
 * https://github.com/jamesls/semidbm
+* https://github.com/dagnelies/pysos
+* https://pythonhosted.org/ajgu/
