@@ -44,6 +44,10 @@ The Metadata Working Group (MWG) is a consortium of leading companies in the dig
 * Preservation and seamless interoperability of digital image metadata
 * Interoperability and availability to all applications, devices, and services
 
+### Table Schema
+
+* http://specs.frictionlessdata.io/table-schema/
+* https://github.com/frictionlessdata/tableschema-py
 
 ### etc
 
