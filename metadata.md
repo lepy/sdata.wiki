@@ -13,5 +13,6 @@
 * float, (float32, float64, float128)
 * str, (unicode)
 * timestamp (= datetime.isoformat with timezone)
+* uuid ?
 
 
