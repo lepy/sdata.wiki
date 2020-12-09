@@ -55,3 +55,6 @@ The Metadata Working Group (MWG) is a consortium of leading companies in the dig
 * Linear TSV is a line-oriented, portable tabular data format. https://github.com/solidsnack/tsv
 * A library for reading and writing tabular data (csv/xls/json/etc). https://github.com/frictionlessdata/tabulator-py
 * A Python implementation of RFC 3986 including validation and authority parsing. https://pypi.org/project/rfc3986/
+
+
+* https://pages.nist.gov/material-schema/Dataset/
