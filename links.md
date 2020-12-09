@@ -65,3 +65,9 @@ iRODS software was designed to allow curators utilising heterogeneous storage an
   * JMESPath (pronounced "james path") allows you to declaratively specify how to extract elements from a JSON document. https://github.com/jmespath/jmespath.py
   * https://github.com/ICRAR/ijson
 * https://llnl-conduit.readthedocs.io/en/latest/index.html
+
+## Experimental data
+
+* https://pages.nist.gov/material-schema/Dataset/
+* https://materialsdata.nist.gov/handle/11256/1
+* https://materialsdata.nist.gov/handle/11256/940
