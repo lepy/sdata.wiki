@@ -13,3 +13,9 @@ Put most succinctly:
 > “Open data and content can be freely used, modified, and shared by anyone for any purpose”
 
 [opendefinition.org](http://opendefinition.org/)
+
+
+##
+
+* https://schema.org/Dataset
+* https://pages.nist.gov/material-schema/Dataset/
