@@ -19,3 +19,4 @@ Put most succinctly:
 
 * https://schema.org/Dataset
 * https://pages.nist.gov/material-schema/Dataset/
+* https://pypi.org/project/ranger/ ranges (1,3) [1,3] (1, 3]
