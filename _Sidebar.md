@@ -1,6 +1,7 @@
 * [[home]]
 * [[metadata]]
 * [[units]]
+* [[data]]
 * [[datatypes]]
 * [[data_formats]]
 * [[open-definition]]
