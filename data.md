@@ -9,3 +9,4 @@
 
 * https://cryptography.io/en/latest/fernet.html
 * https://pgpy.readthedocs.io/en/latest/#
+  * pip install PGPy
