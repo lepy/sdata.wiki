@@ -1,5 +1,18 @@
 # data
 
+## Data Container
+
+sdata.Container similar to isomme as folder structure or zip
+
+* DATAFRAME = "sdata.Data"
+* CHANNEL = "CHANNEL"
+* DIAGRAM = "DIAGRAM"
+* DOCUMENT = "DOCUMENT"
+* MOVIE = "MOVIE"
+* PHOTO = "PHOTO"
+* REPORT = "REPORT"
+* STATIC = "STATIC"
+
 ## serialization
 
 * https://github.com/etingof/pyasn1
