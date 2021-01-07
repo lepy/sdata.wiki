@@ -58,3 +58,4 @@ The Metadata Working Group (MWG) is a consortium of leading companies in the dig
 
 
 * https://pages.nist.gov/material-schema/Dataset/
+* https://github.com/blaze/datashape
