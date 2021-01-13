@@ -59,6 +59,7 @@ The Metadata Working Group (MWG) is a consortium of leading companies in the dig
 
 * https://pages.nist.gov/material-schema/Dataset/
 * https://github.com/blaze/datashape
+* https://fastparquet.readthedocs.io/en/latest/
 
 * cChardet : to detect non-standard unicode encodings
 * chardet : to detect non-standard unicode encodings
