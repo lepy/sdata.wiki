@@ -3,6 +3,7 @@
 * http://opendefinition.org/
 * http://frictionlessdata.io/
 * https://specs.frictionlessdata.io/data-package/
+  * https://frictionlessdata.io/guide/#tabulator goodtable
 * https://github.com/frictionlessdata/tableschema-py
 * https://github.com/fatiando/pooch
 
