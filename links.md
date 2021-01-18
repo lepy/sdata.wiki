@@ -67,6 +67,7 @@ iRODS software was designed to allow curators utilising heterogeneous storage an
   * https://github.com/ICRAR/ijson
 * https://llnl-conduit.readthedocs.io/en/latest/index.html
 * https://github.com/graphql-python/graphene
+* https://github.com/dpapathanasiou/simple-graph
 
 ## Experimental data
 
