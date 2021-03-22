@@ -35,6 +35,7 @@
 * DIF https://gcmd.nasa.gov/add/difguide/index.html
 * metadata companion library for paegan data model https://github.com/ioos/wicken
 * https://github.com/gweis/isodate/
+* https://en.wikipedia.org/wiki/Technical_data_management_system
 
 ## workflow
 
