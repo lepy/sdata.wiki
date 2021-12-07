@@ -6,6 +6,7 @@
   * https://frictionlessdata.io/guide/#tabulator goodtable
 * https://github.com/frictionlessdata/tableschema-py
 * https://github.com/fatiando/pooch
+* https://github.com/lepy/exdir/blob/dev/examples/usecase_exdir.py
 
 ## Crate
 
